@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --primary: #4F46E5;
+    --primary-hover: #4338CA;
+    --primary-soft: #EEF2FF;
+    --success: #059669;
+    --success-soft: #ECFDF5;
+    --warning: #D97706;
+    --warning-soft: #FFFBEB;
+    --danger: #DC2626;
+    --danger-soft: #FEF2F2;
+    --info: #0284C7;
+    --info-soft: #F0F9FF;
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --border: #E2E8F0;
+    --text-main: #0F172A;
+    --text-muted: #64748B;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.stApp {
+    background-color: var(--bg);
+    color: var(--text-main);
+}
+
+/* Main content container breathing room */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1240px;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid var(--border);
+}
+
+.sidebar-brand {
+    padding: 0.75rem 0.5rem 1rem 0.5rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1rem;
+}
+
+.sidebar-brand-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-main);
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sidebar-brand-badge {
+    display: inline-block;
+    background: var(--primary);
+    color: #FFFFFF;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.2rem 0.45rem;
+    border-radius: 6px;
+    letter-spacing: 0.03em;
+}
+
+.sidebar-brand-sub {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+/* Page header */
+.page-header {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.35rem 1.6rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.page-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.page-header h1 {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 0;
+    letter-spacing: -0.025em;
+}
+
+.page-header p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    margin: 0.4rem 0 0 0;
+    line-height: 1.5;
+}
+
+.header-pill {
+    display: inline-block;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid #C7D2FE;
+}
+
+/* KPI Metric Cards */
+.kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    height: 100%;
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    margin-bottom: 0.45rem;
+}
+
+.kpi-value {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--text-main);
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.kpi-sub {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+}
+
+/* Generic SaaS Surface Card */
+.saas-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem 1.4rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.saas-card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0 0 0.75rem 0;
+}
+
+/* Skill Chips */
+.chip-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.35rem;
+    margin-bottom: 0.35rem;
+}
+
+.skill-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.28rem 0.68rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.chip-neutral {
+    background: #F1F5F9;
+    color: #334155;
+    border: 1px solid #CBD5E1;
+}
+
+.chip-primary {
+    background: var(--primary-soft);
+    color: #3730A3;
+    border: 1px solid #C7D2FE;
+}
+
+.chip-match {
+    background: var(--success-soft);
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+}
+
+.chip-missing {
+    background: var(--danger-soft);
+    color: #991B1B;
+    border: 1px solid #FECACA;
+}
+
+.chip-extra {
+    background: var(--info-soft);
+    color: #075985;
+    border: 1px solid #BAE6FD;
+}
+
+/* Priority Badges & Suggestion Cards */
+.suggestion-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.75rem;
+}
+
+.suggestion-card.prio-high {
+    border-left-color: var(--danger);
+}
+
+.suggestion-card.prio-medium {
+    border-left-color: var(--warning);
+}
+
+.suggestion-card.prio-low {
+    border-left-color: var(--info);
+}
+
+.suggestion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+}
+
+.suggestion-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.badge-high {
+    background: var(--danger-soft);
+    color: #991B1B;
+    border: 1px solid #FECACA;
+}
+
+.badge-medium {
+    background: var(--warning-soft);
+    color: #92400E;
+    border: 1px solid #FDE68A;
+}
+
+.badge-low {
+    background: var(--info-soft);
+    color: #075985;
+    border: 1px solid #BAE6FD;
+}
+
+.suggestion-detail {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    margin-bottom: 0.45rem;
+    line-height: 1.45;
+}
+
+.suggestion-action {
+    font-size: 0.86rem;
+    color: var(--text-main);
+    background: #F8FAFC;
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #E2E8F0;
+    line-height: 1.45;
+}
+
+/* Disclaimer box */
+.disclaimer-banner {
+    background: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-left: 4px solid #D97706;
+    border-radius: 10px;
+    padding: 0.85rem 1.1rem;
+    font-size: 0.84rem;
+    color: #78350F;
+    line-height: 1.5;
+    margin: 0.75rem 0 1.25rem 0;
+}
+
+/* Profile info grid */
+.profile-field {
+    background: #F8FAFC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.75rem 0.95rem;
+    height: 100%;
+}
+
+.profile-field-label {
+    font-size: 0.73rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+}
+
+.profile-field-value {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-top: 0.25rem;
+    word-break: break-word;
+}
+
+.profile-field-missing {
+    color: #94A3B8;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* Role recommendation card */
+.role-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.15rem 1.3rem;
+    height: 100%;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.role-rank-badge {
+    display: inline-block;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    margin-bottom: 0.45rem;
+}
+
+.role-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+}
+
+.role-score {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Clean buttons */
+div.stButton > button[kind="primary"] {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+div.stButton > button {
+    border-radius: 8px;
+    font-weight: 500;
+}

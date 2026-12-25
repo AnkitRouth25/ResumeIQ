@@ -1,0 +1,37 @@
+[
+  {
+    "id": "jd_python_dev",
+    "title": "Junior Python Developer",
+    "company": "Apex Systems Tech (Sample)",
+    "location": "Bengaluru / Hybrid",
+    "description": "We are looking for a Junior Python Developer to join our core platform engineering team. You will design and maintain clean, modular Python services, RESTful APIs, and automated data workflows.\n\nResponsibilities:\n- Develop and maintain scalable backend services using Python, FastAPI, or Django.\n- Design relational database schemas and write optimized SQL queries in PostgreSQL and SQLite.\n- Build automated unit and integration tests using PyTest to maintain high code reliability.\n- Containerize services with Docker and collaborate using Git, GitHub, and CI/CD pipelines.\n- Process structured datasets using Pandas and integrate third-party REST APIs.\n\nRequired Qualifications:\n- Strong proficiency in Python 3, Object-Oriented Programming, and Data Structures.\n- Hands-on experience with Flask, FastAPI, or Django and REST API design.\n- Solid understanding of SQL, PostgreSQL, or SQLite.\n- Familiarity with Git, Linux, Docker, and PyTest.\n- Bonus: Experience with AWS, Redis, or Streamlit dashboards."
+  },
+  {
+    "id": "jd_data_analyst",
+    "title": "Data Analyst",
+    "company": "FinSight Analytics (Sample)",
+    "location": "Mumbai / Remote",
+    "description": "FinSight Analytics is seeking a detail-oriented Data Analyst to transform business datasets into clear operational insights and executive dashboards.\n\nResponsibilities:\n- Extract, clean, and validate large datasets using SQL, Python, and Pandas.\n- Build interactive KPI dashboards and recurring reports in Power BI, Tableau, and Plotly.\n- Conduct exploratory data analysis, statistical analysis, and A/B testing to identify growth trends.\n- Maintain reliable ETL and data cleaning pipelines using PostgreSQL, MySQL, and Excel.\n- Collaborate with product and finance teams to translate metrics into business recommendations.\n\nRequired Qualifications:\n- Proficiency in SQL, Python (Pandas, NumPy), and Microsoft Excel (Pivot Tables, formulas).\n- Experience building dashboards in Power BI or Tableau.\n- Strong foundation in Statistics, hypothesis testing, and data visualization (Matplotlib, Seaborn).\n- Familiarity with Jupyter Notebooks and Git is a plus."
+  },
+  {
+    "id": "jd_java_dev",
+    "title": "Associate Java Developer",
+    "company": "CloudBridge Enterprise (Sample)",
+    "location": "Pune / On-site",
+    "description": "Join our enterprise backend team as an Associate Java Developer building high-throughput microservices and customer-facing REST APIs.\n\nResponsibilities:\n- Write clean, maintainable Java 17 code using Spring Boot, Spring Security, and Hibernate / JPA.\n- Design and optimize relational data models in MySQL and PostgreSQL.\n- Write comprehensive unit tests using JUnit and Mockito and manage builds with Maven.\n- Work within a Microservices architecture utilizing Kafka, Docker, and CI/CD pipelines.\n- Review pull requests and follow Git version control best practices.\n\nRequired Qualifications:\n- Strong core Java programming skills and solid grasp of Data Structures and Algorithms.\n- Hands-on project or internship experience with Spring Boot, REST API, and SQL.\n- Familiarity with Hibernate, Maven, JUnit, Git, and Linux.\n- Exposure to Docker, AWS, or Redis is advantageous."
+  },
+  {
+    "id": "jd_ml_engineer",
+    "title": "Machine Learning Engineer (Campus Hire)",
+    "company": "Veridian AI Labs (Sample)",
+    "location": "Hyderabad / Hybrid",
+    "description": "Veridian AI Labs is hiring a Machine Learning Engineer to research, build, and deploy NLP and predictive analytics systems into production.\n\nResponsibilities:\n- Design end-to-end machine learning and NLP pipelines using Python, Scikit-learn, Pandas, and NumPy.\n- Experiment with deep learning models in PyTorch or TensorFlow and evaluate model quality rigorously.\n- Implement text preprocessing, TF-IDF vectorization, cosine similarity, and feature engineering workflows.\n- Package and serve ML models via FastAPI or Streamlit applications containerized with Docker.\n- Track experiments and maintain reproducible training code using Git, Jupyter, and MLflow.\n\nRequired Qualifications:\n- Strong Python programming skills and mathematical foundation in Statistics and Machine Learning.\n- Hands-on experience with Scikit-learn, Pandas, NumPy, and NLP techniques.\n- Experience with PyTorch or TensorFlow and SQL data extraction.\n- Familiarity with Docker, AWS, FastAPI, or Streamlit for model deployment."
+  },
+  {
+    "id": "jd_cloud_engineer",
+    "title": "Junior Cloud & DevOps Engineer",
+    "company": "Stratos Infrastructure (Sample)",
+    "location": "Bengaluru / Hybrid",
+    "description": "We are hiring a Junior Cloud Engineer to help automate cloud environments, container orchestration, and CI/CD release pipelines.\n\nResponsibilities:\n- Provision and manage cloud resources on AWS (EC2, S3, IAM, RDS, AWS Lambda) using Terraform.\n- Containerize microservices with Docker and deploy workloads on Kubernetes.\n- Build and maintain automated CI/CD pipelines using GitHub Actions and Jenkins.\n- Write Bash and Python automation scripts for Linux server operations and log analysis.\n- Configure Nginx reverse proxies and monitor service health using Prometheus and Grafana.\n\nRequired Qualifications:\n- Strong Linux administration fundamentals and proficiency in Bash and Python scripting.\n- Hands-on experience with AWS, Docker, Git, and CI/CD concepts.\n- Working knowledge of Terraform, Kubernetes, and GitHub Actions.\n- Exposure to Ansible, Azure, or GCP is a plus."
+  }
+]

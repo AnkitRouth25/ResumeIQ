@@ -1,0 +1,181 @@
+[
+  {
+    "role": "Python Developer",
+    "summary": "Designs, builds, and maintains scalable Python applications, automation tools, APIs, and data-backed services.",
+    "core_skills": [
+      "Python",
+      "SQL",
+      "Git",
+      "REST API",
+      "Django",
+      "Flask",
+      "FastAPI",
+      "PyTest"
+    ],
+    "supporting_skills": [
+      "PostgreSQL",
+      "SQLite",
+      "Docker",
+      "Linux",
+      "Pandas",
+      "SQLAlchemy",
+      "CI/CD",
+      "AWS"
+    ],
+    "career_tips": "Highlight end-to-end Python projects with clean modular architecture, automated tests (PyTest), and database integration."
+  },
+  {
+    "role": "Java Developer",
+    "summary": "Develops enterprise-grade backend systems, APIs, and microservices using Java and the Spring ecosystem.",
+    "core_skills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "REST API",
+      "Hibernate",
+      "Git",
+      "Maven",
+      "JUnit"
+    ],
+    "supporting_skills": [
+      "MySQL",
+      "PostgreSQL",
+      "Microservices",
+      "Docker",
+      "Kafka",
+      "Data Structures",
+      "Linux",
+      "CI/CD"
+    ],
+    "career_tips": "Showcase OOP design patterns, Spring Boot REST APIs with JPA/Hibernate, and unit test coverage with JUnit."
+  },
+  {
+    "role": "Data Analyst",
+    "summary": "Transforms raw datasets into actionable business insights using SQL, Python analytics, statistical methods, and BI dashboards.",
+    "core_skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Excel",
+      "Power BI",
+      "Tableau",
+      "Statistics",
+      "ETL"
+    ],
+    "supporting_skills": [
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "PostgreSQL",
+      "MySQL",
+      "Jupyter",
+      "BigQuery"
+    ],
+    "career_tips": "Quantify business impact in projects (e.g., identified revenue drivers, reduced reporting time) and publish interactive dashboards."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "summary": "Builds, evaluates, and deploys predictive models, NLP systems, and production machine learning pipelines.",
+    "core_skills": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "NLP",
+      "PyTorch",
+      "TensorFlow",
+      "Statistics"
+    ],
+    "supporting_skills": [
+      "SQL",
+      "Docker",
+      "Git",
+      "FastAPI",
+      "MLflow",
+      "AWS",
+      "Jupyter",
+      "OpenCV",
+      "Streamlit"
+    ],
+    "career_tips": "Go beyond notebook accuracy scores: demonstrate feature engineering, cross-validation, error analysis, and live model deployment."
+  },
+  {
+    "role": "Backend Developer",
+    "summary": "Architects reliable server-side APIs, data models, authentication systems, and high-availability backend infrastructure.",
+    "core_skills": [
+      "REST API",
+      "SQL",
+      "PostgreSQL",
+      "Git",
+      "Docker",
+      "JWT",
+      "Python",
+      "Node.js"
+    ],
+    "supporting_skills": [
+      "FastAPI",
+      "Django",
+      "Spring Boot",
+      "Express.js",
+      "Redis",
+      "MongoDB",
+      "Microservices",
+      "Linux",
+      "CI/CD",
+      "Postman"
+    ],
+    "career_tips": "Emphasize API latency improvements, database schema design, authentication flows, caching, and error handling."
+  },
+  {
+    "role": "Full Stack Developer",
+    "summary": "Delivers complete web applications spanning responsive user interfaces, backend APIs, databases, and cloud deployments.",
+    "core_skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Node.js",
+      "REST API",
+      "SQL",
+      "Git"
+    ],
+    "supporting_skills": [
+      "TypeScript",
+      "Express.js",
+      "MongoDB",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "Next.js",
+      "Docker",
+      "Python",
+      "JWT"
+    ],
+    "career_tips": "Present deployed full-stack projects showing both frontend usability and clean backend/database architecture."
+  },
+  {
+    "role": "Cloud Engineer",
+    "summary": "Provisions, automates, secures, and monitors scalable cloud infrastructure, containers, and CI/CD delivery pipelines.",
+    "core_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "Bash",
+      "Git"
+    ],
+    "supporting_skills": [
+      "Python",
+      "GitHub Actions",
+      "Azure",
+      "GCP",
+      "Jenkins",
+      "Nginx",
+      "Ansible",
+      "Prometheus"
+    ],
+    "career_tips": "Highlight Infrastructure-as-Code (Terraform), containerized deployments, automated CI/CD workflows, and Linux troubleshooting."
+  }
+]
